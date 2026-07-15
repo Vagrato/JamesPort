@@ -17,6 +17,7 @@ const actionButtons = [
     background:
       "bg-cyan-500 hover:bg-cyan-400",
     ariaLabel: "Hire James",
+    download: true,
   },
   {
     label: "My Resume",
@@ -123,6 +124,8 @@ export default function Desktop() {
         hover:-translate-y-1
         hover:scale-105
       "
+      target="_blank"
+      rel="noopener noreferrer"
     >
       Resume
     </a>
