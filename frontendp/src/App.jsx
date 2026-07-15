@@ -20,7 +20,7 @@ const actionButtons = [
   },
   {
     label: "My Resume",
-    href: "#resume",
+    href: "/MyRezume.pdf",
     background:
       "bg-green-500 hover:bg-green-400",
     ariaLabel: "View my Resume",
@@ -105,7 +105,7 @@ export default function Desktop() {
     {/* Resume */}
 
     <a
-      href="#resume"
+      href="/MyRezume.pdf"
       className="
         hidden
         lg:inline-flex
